@@ -1,4 +1,25 @@
 [
+   {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/4KHDHub.png",
+        "fileHash": "sha256-e5265e4f73a66e1654513f2880634b692465548b6d1293b6fbc7abd93ed1a13f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+        "fileSize": 50117,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "4KHDHub",
+        "description": "The 4KHDHub source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/kripmid/cloudstream/builds/4KHDHub.cs3",
+        "name": "4KHDHub"
+    },
     {
         "url": "https://raw.githubusercontent.com/kripmid/cloudstream/builds/LayarKacaProvider.cs3",
         "status": 1,
